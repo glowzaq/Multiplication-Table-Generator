@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #display {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin: 20px 80px;
+        color: #001f3f;
+        font-weight: 900;
+        text-align: justify;
+    }
+    #inp1 {
+        padding: 10px;
+        border-radius: 10px;
+        background-color: coral;
+        color: #333333;
+    }
+    #inp2 {
+        padding: 10px;
+        border-radius: 10px;
+        background-color: orange;
+        color: #333333;
+    }
+    #generate {
+        padding: 10px 30px;
+        border-radius: 10px;
+        background-color: red;
+        margin-left: 10px;
+        font-size: 15px;
+        font-weight: 600;
+        color: #333333;
+    }
+    #generate:hover {
+    background: linear-gradient(45deg, #FF4C4C, #FF0000);
+    transform: scale(1.05);
+    transition: 0.3s;
+    }
+</style>
+<script src="./script.js"></script>
+<body style="text-align: center; background-color: #fff5e6; font-family: Arial, Helvetica, sans-serif;">
+    <h1 style="color: #001f3f;">Multiplication Table Generator</h1>
+    <p style="font-weight: 900; color: #001f3f;">Generate a Multiplication Table</p>
+    <div>
+        <span style="color: #001f3f; font-weight: 900;">FROM: </span>
+        <input id="inp1" type="number">
+        <span style="color: #001f3f; font-weight: 900;">TO: </span>
+        <input id="inp2" type="number">
+        <button onclick="generateBtn()" id="generate">Generate</button>
+        <div id="display">
+            
+        </div>
+    </div>
+</body>
+</html>
